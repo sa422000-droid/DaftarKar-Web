@@ -1,0 +1,12 @@
+{
+  "name": "دفترکار مهرسازی تکنیک",
+  "short_name": "دفترکار",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f5c57",
+  "description": "برنامه جامع مدیریت مهرسازی تکنیک"
+}
